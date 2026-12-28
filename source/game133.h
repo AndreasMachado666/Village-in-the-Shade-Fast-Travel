@@ -1,0 +1,183 @@
+/* Village in the Shade 1.3.3 only. */
+#ifndef FASTTRAVEL_GAME133_H
+#define FASTTRAVEL_GAME133_H
+#define GAME_BUILD 0x6b11cd0bu
+#define GAME_IMAGE_SIZE 0x3252000u
+#define GAME_TEXT_START 0x1000u
+#define GAME_TEXT_END 0xa2e2e7u
+#define GAME_DATA_START 0x1041000u
+#define GAME_DATA_END 0x31c9f00u
+#define RVA_VectorAllocate 0xaf710u
+#define RVA_AttachTask 0x102b20u
+#define RVA_SetSaveFlag 0x148710u
+#define RVA_ClearGameFlag 0x148780u
+#define RVA_FrontLand 0x170c70u
+#define RVA_LandFromPosition 0x171450u
+#define RVA_PositionFromLand 0x171530u
+#define RVA_AreaQuery 0x171850u
+#define RVA_FindCollisionComponent 0x180a20u
+#define RVA_GroundFlags 0x1945c0u
+#define RVA_FootSurface 0x1946b0u
+#define RVA_PlayerWalkUpdate 0x2581f0u
+#define RVA_AnchorResolve 0x2940e0u
+#define RVA_NativeCollisionQuery 0x294b30u
+#define RVA_MapCtor 0x2f5860u
+#define RVA_MapSnap 0x302520u
+#define RVA_StringInputCtor 0x41a910u
+#define RVA_PopupSelectCtor 0x463790u
+#define RVA_HomeCallback 0x4666c0u
+#define RVA_ElsewhereCallback 0x466bb0u
+#define RVA_BackCallback 0x4670a0u
+#define RVA_GameGetFlag 0x48af50u
+#define RVA_MapWarpByCollision 0x49ce30u
+#define RVA_MapGetAnchorPos 0x49f9f0u
+#define RVA_MapIsCollisionArea 0x49ff90u
+#define RVA_MapAdjustCamera 0x4a2ad0u
+#define RVA_MapIsGroundDataElemnt 0x4a3a00u
+#define RVA_MapUpdateScreen 0x4a3ec0u
+#define RVA_MapStashMapObjectClassAll 0x4a5190u
+#define RVA_MapUnstashMapObjectAll 0x4a52c0u
+#define RVA_MapSetPassFilter 0x4a53f0u
+#define RVA_MapReloadEnvironment 0x4a59d0u
+#define RVA_MapSetPassFrameBufferMesh 0x4a6f40u
+#define RVA_MapObjectSetPos 0x4aaae0u
+#define RVA_PlayerGetFrontLandID 0x4c4280u
+#define RVA_TaskCreate_GamePopupSelect 0x4d5ad0u
+#define RVA_TaskGetLivelihoodMainTaskID 0x4d6080u
+#define RVA_NativeListRowCtor 0x5138d0u
+#define RVA_GenericListCtor 0x513c50u
+#define RVA_BaseEndWait 0x712bb0u
+#define RVA_ObjectSetPosXY 0x714760u
+#define RVA_TaskSetNextState_Push 0x7254d0u
+#define RVA_WaitPoll 0x7421f0u
+#define RVA_TaskRegistryLookup 0x7432a0u
+#define RVA_MakeLayerPath 0x7994c0u
+#define RVA_ListBaseCtor 0x7af060u
+#define RVA_PadHelpRender 0x7ba560u
+#define RVA_ItemCommand 0x820730u
+#define RVA_FreeAllocation 0x8fe300u
+#define RVA_Allocate 0x8fe3c0u
+#define RVA_GameManager 0x1121190u
+#define RVA_TaskRegistry 0x1129260u
+#define RVA_UiTaskRoot 0x1129278u
+#define RVA_PadManager 0x11292b8u
+#define RVA_EngineHeap 0x31754f8u
+#define RVA_RegionAtPos 0x1da170u
+#define RVA_RegionLookup 0x1920a0u
+#define RVA_TerrainEntry 0x7e91a0u
+#define RVA_TileOccupant 0x1e6b30u
+#define RVA_ScreenFade 0x7f74d0u
+#define RVA_SoundLookup 0x78ae40u
+#define RVA_SoundPlay 0x78b010u
+#define RVA_SoundDestroy 0x78c630u
+#define RVA_SoundManager 0x1129238u
+#define RVA_TileOverlay 0x16e0e0u
+#define RVA_AttachVisual 0x762380u
+#define RVA_ItemHelpText 0x5c5dc0u
+#define RVA_StringReserve 0x691c90u
+#define RVA_InputDefinitionTable 0x6a46d0u
+#define RVA_TableFind 0x42ea0u
+#define RVA_ResolveInputAlias 0x823c50u
+#define RVA_RemapInput 0x823b00u
+#define RVA_PadMask 0x8240c0u
+#define RVA_InputDataRoot 0x11291f0u
+#define RVA_RawPadState 0x316e160u
+#define RVA_MapTaskUpdate 0x300d20u
+#define RVA_MapPopupText 0x590680u
+#define RVA_MapLandmarkDB 0x2bfb0u
+#define RVA_MapTextInit 0x7f7c80u
+#define RVA_MapTextSet 0x7f9850u
+#define RVA_MapCommand 0x8205d0u
+#define RVA_Language 0x11291e0u
+/* All actual module-relative dependencies, including direct calls and globals. */
+#define RVA_SubInventory 0x156e80u
+#define RVA_Addable 0x157ca0u
+#define RVA_ItemCtor 0x10c390u
+#define RVA_InsertInventory 0x1564d0u
+#define GAME_RVAS(X) \
+  X(0x102610u, 0) \
+  X(0x2e510u, 0) \
+  X(0x6a42c0u, 0) \
+  X(0x46090u, 0) \
+  X(0xadde0u, 0) \
+  X(0xfc7f0u, 0) \
+  X(0x52ebe0u, 0) \
+  X(0x0fe070u, 0) \
+  X(0x691960u, 0) \
+  X(0x810820u, 0) \
+  X(0x75aa40u, 0) \
+  X(0x11292a0u, 1) \
+  X(RVA_SubInventory, 0) \
+  X(RVA_Addable, 0) \
+  X(RVA_ItemCtor, 0) \
+  X(RVA_InsertInventory, 0) \
+  X(RVA_VectorAllocate, 0) \
+  X(RVA_AttachTask, 0) \
+  X(RVA_SetSaveFlag, 0) \
+  X(RVA_ClearGameFlag, 0) \
+  X(RVA_FrontLand, 0) \
+  X(RVA_LandFromPosition, 0) \
+  X(RVA_PositionFromLand, 0) \
+  X(RVA_AreaQuery, 0) \
+  X(RVA_FindCollisionComponent, 0) \
+  X(RVA_GroundFlags, 0) \
+  X(RVA_FootSurface, 0) \
+  X(RVA_PlayerWalkUpdate, 0) \
+  X(RVA_AnchorResolve, 0) \
+  X(RVA_NativeCollisionQuery, 0) \
+  X(RVA_MapCtor, 0) \
+  X(RVA_MapSnap, 0) \
+  X(RVA_StringInputCtor, 0) \
+  X(RVA_PopupSelectCtor, 0) \
+  X(RVA_HomeCallback, 0) \
+  X(RVA_ElsewhereCallback, 0) \
+  X(RVA_BackCallback, 0) \
+  X(RVA_GameGetFlag, 0) \
+  X(RVA_MapGetAnchorPos, 0) \
+  X(RVA_TaskCreate_GamePopupSelect, 0) \
+  X(RVA_NativeListRowCtor, 0) \
+  X(RVA_ObjectSetPosXY, 0) \
+  X(RVA_TaskSetNextState_Push, 0) \
+  X(RVA_WaitPoll, 0) \
+  X(RVA_TaskRegistryLookup, 0) \
+  X(RVA_MakeLayerPath, 0) \
+  X(RVA_ListBaseCtor, 0) \
+  X(RVA_PadHelpRender, 0) \
+  X(RVA_ItemCommand, 0) \
+  X(RVA_FreeAllocation, 0) \
+  X(RVA_Allocate, 0) \
+  X(RVA_GameManager, 1) \
+  X(RVA_TaskRegistry, 1) \
+  X(RVA_UiTaskRoot, 1) \
+  X(RVA_PadManager, 1) \
+  X(RVA_RegionAtPos, 0) \
+  X(RVA_RegionLookup, 0) \
+  X(RVA_TerrainEntry, 0) \
+  X(RVA_TileOccupant, 0) \
+  X(RVA_ScreenFade, 0) \
+  X(RVA_SoundLookup, 0) \
+  X(RVA_SoundPlay, 0) \
+  X(RVA_SoundDestroy, 0) \
+  X(RVA_SoundManager, 1) \
+  X(RVA_TileOverlay, 0) \
+  X(RVA_AttachVisual, 0) \
+  X(RVA_ItemHelpText, 0) \
+  X(RVA_StringReserve, 0) \
+  X(RVA_InputDefinitionTable, 0) \
+  X(RVA_TableFind, 0) \
+  X(RVA_ResolveInputAlias, 0) \
+  X(0x475fd0u, 0) \
+  X(0x47e190u, 0) \
+  X(RVA_RemapInput, 0) \
+  X(RVA_PadMask, 0) \
+  X(RVA_InputDataRoot, 1) \
+  X(RVA_RawPadState, 1) \
+  X(RVA_MapTaskUpdate, 0) \
+  X(RVA_MapPopupText, 0) \
+  X(RVA_MapLandmarkDB, 0) \
+  X(RVA_MapTextInit, 0) \
+  X(RVA_MapTextSet, 0) \
+  X(RVA_MapCommand, 0) \
+  X(RVA_Language, 1) \
+  X(RVA_EngineHeap, 1)
+#endif
